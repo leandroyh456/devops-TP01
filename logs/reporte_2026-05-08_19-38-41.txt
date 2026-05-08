@@ -1,0 +1,22 @@
+===============================
+  REPORTE DE SALUD — 2026-05-08_19-38-41
+===============================
+
+--- CPU ---
+Uso CPU: 0.0%
+
+--- MEMORIA ---
+Total: 1.9Gi | Usado: 462Mi | Libre: 723Mi
+
+--- DISCO ---
+Total: 19G | Usado: 5.4G | Libre: 13G | Uso: 30%
+
+--- PROCESOS TOP 5 (por CPU) ---
+/opt/theia/node      CPU: 0.3%
+/opt/theia/node      CPU: 0.3%
+/bin/runtime-info-service CPU: 0.2%
+/sbin/init           CPU: 0.2%
+/usr/bin/containerd  CPU: 0.1%
+
+--- UPTIME ---
+ 19:38:41 up 17 min,  0 user,  load average: 0.00, 0.01, 0.02
